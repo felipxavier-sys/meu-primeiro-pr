@@ -1,2 +1,6 @@
 # meu-primeiro-pr
-Repositorio de treino para meu primeiro Pull Request
+
+Repositório de treino para o meu primeiro Pull Request. 🚀
+
+Este repositório foi criado para praticar o fluxo de contribuição no GitHub:
+branch → commit → push → Pull Request → merge.
